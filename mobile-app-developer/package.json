@@ -1,0 +1,15 @@
+{
+  "name": "bizalign-fleet-mock-api",
+  "version": "1.0.0",
+  "description": "Mock inspection API for the AR Experts mobile developer take-home task",
+  "main": "mock-server.js",
+  "private": true,
+  "scripts": {
+    "start": "node mock-server.js",
+    "start:reliable": "FAILURE_RATE=0 node mock-server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
